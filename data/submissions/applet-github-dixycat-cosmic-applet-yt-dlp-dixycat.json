@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Dixycat-ext-cosmic-yt-dlp",
+  "description": "A COSMIC panel and dock applet for downloading YouTube videos and audio directly using yt-dlp. Actively maintained fork with updates and fixes.",
+  "repo": "https://github.com/dixycat/cosmic-applet-yt-dlp-dixycat",
+  "icon": "https://github.com/dixycat/cosmic-applet-yt-dlp-dixycat/blob/master/res/icons/hicolor/scalable/apps/Dixycat-yt-dlp-icon.png",
+  "developer": "Dixycat"
+}
