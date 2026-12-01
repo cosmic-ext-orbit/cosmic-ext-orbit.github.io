@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "cosmic-ext-nightlight",
+  "description": "Night Light is an applet for the COSMIC desktop that warms your screen's colors at night to cut blue light.",
+  "repo": "https://github.com/cosmic-nightlight/cosmic-ext-nightlight",
+  "icon": "https://github.com/cosmic-nightlight/cosmic-ext-nightlight/blob/main/data/icons/hicolor/scalable/apps/io.github.cosmic_ext_nightlight.svg",
+  "developer": "Daniel Watts"
+}
