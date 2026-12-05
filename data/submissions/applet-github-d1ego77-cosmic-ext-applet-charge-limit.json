@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Charge Limit",
+  "description": "Toggle UPower's battery charge limit (Preserve battery health), like GNOME 48, without needing system76-power.",
+  "repo": "https://github.com/d1ego77/cosmic-ext-applet-charge-limit",
+  "icon": "https://raw.githubusercontent.com/d1ego77/cosmic-ext-applet-charge-limit/HEAD/data/icons/scalable/apps/io.github.d1ego77.CosmicExtAppletChargeLimit.svg",
+  "developer": "d1ego77"
+}
