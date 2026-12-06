@@ -1,9 +1,9 @@
 {
   "category": "applets",
   "name": "Drives",
-  "description": "",
+  "description": "View and unmount your USB drives and network shares from one applet.",
   "repo": "https://github.com/cosmic-ext-orbit/cosmic-ext-applet-drives",
-  "icon": "https://raw.githubusercontent.com/cosmic-ext-orbit/cosmic-ext-applet-drives/HEAD/resources/icons/hicolor/scalable/apps/icon.svg",
-  "developer": "COSMIC Orbit Devs",
+  "icon": "https://raw.githubusercontent.com/cosmic-ext-orbit/cosmic-ext-applet-drives/refs/heads/main/resources/icons/hicolor/scalable/apps/logo.svg",
+  "developer": "Jonathan Capps",
   "created_at": "2025-10-30"
 }
