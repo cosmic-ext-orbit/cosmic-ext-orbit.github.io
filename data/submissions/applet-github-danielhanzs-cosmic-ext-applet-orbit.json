@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Orbit",
+  "description": "Orbit is a quick settings and control center applet for the COSMIC™ desktop. It puts quick toggles, sliders, your calendar, the weather, notifications and what's playing in one popup on your panel. It follows your COSMIC theme.",
+  "repo": "https://github.com/danielhanzs/cosmic-ext-applet-orbit",
+  "icon": "https://raw.githubusercontent.com/danielhanzs/cosmic-ext-applet-orbit/main/data/icons/scalable/apps/io.github.danielhanzs.CosmicExtAppletOrbit.svg",
+  "developer": "Dániel Hánzs"
+}
