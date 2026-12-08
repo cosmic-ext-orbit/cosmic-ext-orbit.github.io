@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Aprilrics",
+  "description": "COSMIC desktop panel applet for synced lyrics, playback controls, and an audio-reactive visualizer on Pop!_OS and Linux. Works with Spotify and any MPRIS player.",
+  "repo": "https://github.com/kennethbulaga/aprilrics",
+  "icon": "https://raw.githubusercontent.com/kennethbulaga/aprilrics/main/resources/icons/hicolor/128x128/apps/dev.kennethbulaga.Aprilrics.png",
+  "developer": "kennethbulaga"
+}
