@@ -1,0 +1,8 @@
+{
+  "category": "applications",
+  "name": "Audio Device Renamer",
+  "description": "Rename audio outputs and inputs (Bluetooth, USB, HDMI, internal sound card) and change their type and icon, for the COSMIC™ desktop. Bluetooth speakers that announce themselves as a headset can become “Speakers” in the sound settings. Writes a single WirePlumber rules file, without administrator rights. Available as a .deb package on GitHub releases.",
+  "repo": "https://github.com/NicolasB-Pro/cosmic-ext-audio-renamer",
+  "icon": "https://raw.githubusercontent.com/NicolasB-Pro/cosmic-ext-audio-renamer/main/res/icons/hicolor/scalable/apps/co.scopa.AudioRenamer.svg",
+  "developer": "Nicolas B"
+}
