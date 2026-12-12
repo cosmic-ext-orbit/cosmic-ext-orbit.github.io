@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "RunKat",
+  "description": "A running cat shows CPU usage, frequency or temperature. It speeds up as the selected reading rises and sleeps below a threshold you set.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-runkat",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-runkat/main/resources/io.github.reality2_roycdavies.cosmic-runkat.svg",
+  "developer": "Roy C. Davies"
+}
