@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "FeedLizard",
-  "description": "A native libcosmic reader for RSS, Atom and JSON Feed. Organize subscriptions into folders, search offline and read by scrolling or turning pages. Import and export OPML or back up encrypted subscriptions with Nostr.",
+  "description": "A native libcosmic reader for RSS, Atom and JSON Feed on x86-64 and ARM64. Scroll through articles or turn pages in Book View. Organize feeds in folders, search offline, import and export OPML, and back up encrypted subscriptions with Nostr. The optional COSMIC panel applet shows your unread count and lets you open a folder or refresh feeds.",
   "repo": "https://github.com/fagioli/FeedLizard-COSMIC",
   "icon": "https://raw.githubusercontent.com/fagioli/FeedLizard-COSMIC/main/data/io.github.feedlizard.FeedLizard.png",
   "developer": "Brian Fagioli"
