@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Tailscale VPN",
+  "description": "Connect to Tailscale, choose an exit node, switch accounts and send files to other devices with Taildrop. Requires the Tailscale client.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-tailscale",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-tailscale/main/resources/io.github.reality2_roycdavies.cosmic-tailscale.svg",
+  "developer": "Roy C. Davies"
+}
