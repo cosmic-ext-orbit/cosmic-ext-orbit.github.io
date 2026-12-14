@@ -3,6 +3,7 @@
   "name": "Cosmic Video Metadata Editor",
   "description": "Simple utility used for setting basic metadata information for videos and television series videos to help with Jellyfin and other media server indexing.",
   "repo": "https://github.com/whtdrgn101/cosmic-video-metadata-editor",
-  "icon": "https://github.com/whtdrgn101/cosmic-video-metadata-editor/blob/main/resources/icons/hicolor/scalable/apps/icon.svg",
-  "developer": "Timothy A DeWees"
+  "icon": "https://raw.githubusercontent.com/whtdrgn101/cosmic-video-metadata-editor/main/resources/icons/hicolor/scalable/apps/icon.svg",
+  "developer": "Timothy A DeWees",
+  "created_at": "2026-12-14"
 }
