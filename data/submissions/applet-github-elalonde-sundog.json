@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Sundog",
+  "description": "COSMIC™ panel applet for the weather: hourly and daily forecasts for places in the US and internationally, and local weather alerts for places in the United States.",
+  "repo": "https://github.com/elalonde/sundog",
+  "icon": "https://raw.githubusercontent.com/elalonde/sundog/HEAD/data/icons/hicolor/scalable/apps/io.github.elalonde.sundog.svg",
+  "developer": "elalonde"
+}
