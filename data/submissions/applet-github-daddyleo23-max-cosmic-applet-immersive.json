@@ -1,0 +1,9 @@
+{
+  "category": "applets",
+  "name": "COSMIC Immersive",
+  "description": "A native COSMIC desktop applet to toggle the Panel and Dock visibility in one click for distraction-free gaming and media, featuring a quick-options popup (Panel/Dock target selector and Do Not Disturb sync) and CLI shortcut support.",
+  "repo": "https://github.com/daddyleo23-max/cosmic-applet-immersive",
+  "icon": "https://raw.githubusercontent.com/daddyleo23-max/cosmic-applet-immersive/main/resources/icon.svg",
+  "developer": "DaddyLeo",
+  "created_at": "2026-12-15"
+}
