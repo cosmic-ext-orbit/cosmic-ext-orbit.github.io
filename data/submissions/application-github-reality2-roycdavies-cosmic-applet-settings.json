@@ -1,0 +1,8 @@
+{
+  "category": "applications",
+  "name": "COSMIC Extras",
+  "description": "Configure community applets in one window and see which ones are on your panel or dock. Developers can add settings using a JSON protocol.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-applet-settings",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-applet-settings/main/resources/io.github.reality2_roycdavies.cosmic-applet-settings.svg",
+  "developer": "Roy C. Davies"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "WiFi Hotspot",
+  "description": "Start and stop a NetworkManager Wi-Fi hotspot from the panel. Choose the network interfaces, hotspot name and password.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-hotspot",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-hotspot/main/resources/io.github.reality2_roycdavies.cosmic-hotspot.svg",
+  "developer": "Roy C. Davies"
+}

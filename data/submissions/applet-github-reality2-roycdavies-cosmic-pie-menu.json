@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "COSMIC Pie Menu",
+  "description": "Launch dock favourites, switch between running apps and open dock applets from a radial menu. Supports optional touchpad gestures.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-pie-menu",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-pie-menu/main/resources/io.github.reality2_roycdavies.cosmic-pie-menu.svg",
+  "developer": "Roy C. Davies"
+}
