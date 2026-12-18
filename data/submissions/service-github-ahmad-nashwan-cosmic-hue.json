@@ -1,0 +1,8 @@
+{
+  "category": "services",
+  "name": "cosmic-hue",
+  "description": "A tool that changes your COSMIC accent color and terminal theme to match your wallpaper.",
+  "repo": "https://github.com/ahmad-nashwan/cosmic-hue",
+  "icon": "https://raw.githubusercontent.com/ahmad-nashwan/cosmic-hue/main/assets/icon.png",
+  "developer": "Ahmad Nashwan"
+}
