@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Ctrl Space",
+  "description": "Ctrl Space is a quick settings and control center applet for the COSMIC™ desktop. Quick toggles, sliders, your calendar, the weather, notifications and what's playing, one click or Ctrl+Space away. It follows your COSMIC theme.",
+  "repo": "https://github.com/danielhanzs/cosmic-ext-applet-ctrl-space",
+  "icon": "https://raw.githubusercontent.com/danielhanzs/cosmic-ext-applet-ctrl-space/refs/heads/main/data/icons/scalable/apps/io.github.danielhanzs.CosmicExtAppletCtrlSpace.svg",
+  "developer": "Hánzs Dániel"
+}
