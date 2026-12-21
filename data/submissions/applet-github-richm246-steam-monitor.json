@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Steam Monitor",
+  "description": "Steam Monitor is a customisable COSMIC desktop applet written in Rust for monitoring and controlling Steam downloads.",
+  "repo": "https://github.com/Richm246/steam-monitor",
+  "icon": "https://raw.githubusercontent.com/Richm246/steam-monitor/main/resources/icon.svg",
+  "developer": "Rich"
+}
