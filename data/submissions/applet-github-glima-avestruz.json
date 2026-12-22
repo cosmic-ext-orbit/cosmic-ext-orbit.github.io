@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Avestruz",
+  "description": "NOSTR client for the COSMIC Desktop",
+  "repo": "https://github.com/glima/avestruz",
+  "icon": "https://github.com/glima/avestruz/blob/main/site/assets/icon.png",
+  "developer": "Gustavo Lima Chaves"
+}
