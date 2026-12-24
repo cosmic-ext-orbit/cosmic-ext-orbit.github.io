@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "NieR for COSMIC",
+  "description": "Launcher menu, dock and theme in the style of the NieR: Automata menus",
+  "repo": "https://github.com/reiify/nier-cosmic",
+  "icon": "https://raw.githubusercontent.com/reiify/nier-cosmic/main/menu/nier-menu.svg",
+  "developer": "reiify",
+  "created_at": "2026-12-24"
+}
