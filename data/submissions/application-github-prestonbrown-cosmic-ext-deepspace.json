@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "Deepspace",
+  "description": "Out of disk space? Find out what's eating it and get it back, with the same kind of charts you already know from the Mac or Windows.",
+  "repo": "https://github.com/prestonbrown/cosmic-ext-deepspace",
+  "icon": "https://raw.githubusercontent.com/prestonbrown/cosmic-ext-deepspace/HEAD/res/io.github.prestonbrown.cosmic-ext-deepspace.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-21"
+}

@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "Jotmark",
+  "description": "Write it down before you forget it. Just a simple note-taking app with some cloud syncing, and your notes are ordinary text files in a folder, so you'll never be stuck with it.",
+  "repo": "https://github.com/prestonbrown/cosmic-ext-jotmark",
+  "icon": "https://raw.githubusercontent.com/prestonbrown/cosmic-ext-jotmark/HEAD/res/io.github.prestonbrown.cosmic_ext_jotmark.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-25"
+}
