@@ -1,0 +1,8 @@
+{
+  "category": "themes",
+  "name": "Rice Toolkit for COSMIC™",
+  "description": "Six ready-made looks (rices) for the COSMIC™ desktop: colors, corners, wallpaper and icons, with a GTK4 Rice Picker to preview and switch them. Every switch is backed up and undone with one command; on newer COSMIC Settings each rice also shows up as a theme card.",
+  "repo": "https://github.com/ggregoro/Cosmic-Desktop-Customization",
+  "icon": "https://raw.githubusercontent.com/ggregoro/Cosmic-Desktop-Customization/main/icons/io.github.ggregoro.RicePicker.svg",
+  "developer": "ggregoro"
+}
