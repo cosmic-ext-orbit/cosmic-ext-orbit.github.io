@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Meridian",
-  "description": "Get your monitor to show the right colors, and get two monitors to match as well as they possibly can. Best with a USB colorimeter, but you can eye-calibrate as well.",
+  "description": "Get your monitor to show the right colors, and get two monitors to match as well as they possibly can. Best with a USB colorimeter, but you can match two monitors by eye as well.",
   "repo": "https://github.com/prestonbrown/cosmic-ext-meridian",
   "icon": "https://raw.githubusercontent.com/prestonbrown/cosmic-ext-meridian/HEAD/packaging/io.github.prestonbrown.Meridian.svg",
   "developer": "Preston Brown",
