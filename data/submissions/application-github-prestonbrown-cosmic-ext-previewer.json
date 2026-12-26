@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Previewer",
-  "description": "File previewer for images, RAW, PDF, video, 3D models, G-code, fonts, code and archives, with thumbnails in COSMIC Files",
+  "description": "See what's in a photo, PDF, 3D model or office document without opening every single one of them. If you miss Quick Look on the Mac, this is for you.",
   "repo": "https://github.com/prestonbrown/cosmic-ext-previewer",
   "icon": "https://raw.githubusercontent.com/prestonbrown/cosmic-ext-previewer/HEAD/res/io.github.prestonbrown.cosmic-ext-previewer.svg",
   "developer": "Preston Brown",

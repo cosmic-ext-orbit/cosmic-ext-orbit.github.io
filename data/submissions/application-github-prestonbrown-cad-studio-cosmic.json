@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "CAD Studio",
+  "description": "Need a bracket, a box or a replacement knob? Describe it, let an AI agent model it, drag a slider until it fits and print it. No CAD skills needed.",
+  "repo": "https://github.com/prestonbrown/cad-studio-cosmic",
+  "icon": "https://raw.githubusercontent.com/prestonbrown/cad-studio-cosmic/HEAD/app/resources/app-icon.png",
+  "developer": "Preston Brown",
+  "created_at": "2026-11-04"
+}

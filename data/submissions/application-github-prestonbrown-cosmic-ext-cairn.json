@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "Cairn",
+  "description": "A step up from your super basic calculator. Work out a budget or a recipe line by line, and change a number later without starting over. Graph a function if that's what you need.",
+  "repo": "https://github.com/prestonbrown/cosmic-ext-cairn",
+  "icon": "https://raw.githubusercontent.com/prestonbrown/cosmic-ext-cairn/HEAD/res/io.github.prestonbrown.cosmic_ext_cairn.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-25"
+}
