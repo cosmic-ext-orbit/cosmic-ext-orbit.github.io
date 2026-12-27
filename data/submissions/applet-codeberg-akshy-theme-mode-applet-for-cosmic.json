@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Theme Mode Switcher",
+  "description": "Theme Mode switcher is an applet for cosmic DE to easily switch between light and dark theme modes using a single click from the panel itself",
+  "repo": "https://codeberg.org/akshy/theme-mode-applet-for-cosmic",
+  "icon": "https://codeberg.org/akshy/theme-mode-applet-for-cosmic/raw/branch/main/resources/icon.svg",
+  "developer": "akshy"
+}
