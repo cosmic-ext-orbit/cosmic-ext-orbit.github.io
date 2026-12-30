@@ -4,5 +4,6 @@
   "description": "GameMode status applet",
   "repo": "https://github.com/D-Brox/cosmic-ext-applet-gamemode-status",
   "developer": "D-Brox",
-  "created_at": "2024-09-07"
+  "created_at": "2024-09-07",
+  "ai_usage": "none"
 }

@@ -4,5 +4,6 @@
   "description": "Windows-style taskbar — one labeled button per open window instead of grouping by app; click to focus, click again to minimize",
   "repo": "https://github.com/DRStranglove/cosmic-ext-applet-taskbar",
   "developer": "DRStranglove",
-  "created_at": "2026-07-26"
+  "created_at": "2026-07-26",
+  "ai_usage": "generated"
 }

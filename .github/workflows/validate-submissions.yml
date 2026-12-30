@@ -1,0 +1,34 @@
+name: Validate submissions
+
+on:
+  pull_request:
+    paths:
+      - "data/submissions/**"
+      - "scripts/sync-projects.py"
+      - "scripts/validate-submissions.py"
+      - ".github/workflows/validate-submissions.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "data/submissions/**"
+      - "scripts/sync-projects.py"
+      - "scripts/validate-submissions.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Check submission JSON integrity
+        run: python3 ./scripts/validate-submissions.py

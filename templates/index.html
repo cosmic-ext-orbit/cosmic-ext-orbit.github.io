@@ -34,8 +34,21 @@
 					<option value="oldest">Age · oldest first</option>
 				</select>
 			</label>
+			<label class="catalog-sort" hidden>
+				<span>AI usage</span>
+				<select id="ai-filter">
+					<option value="all" selected>All</option>
+					<option value="none">No AI</option>
+					<option value="assisted">AI-assisted</option>
+					<option value="generated">AI-generated</option>
+				</select>
+			</label>
 		</div>
 	</div>
+	<aside class="ai-disclosure" aria-labelledby="ai-disclosure-title">
+		<h3 id="ai-disclosure-title">About AI usage</h3>
+		<p>Each project’s developer chose its AI usage level when submitting it. COSMIC Orbit does not verify these answers. Projects marked <strong>AI-generated</strong> may have code that was not written or fully reviewed by hand. Check the project’s source and its license before you install it.</p>
+	</aside>
 	<p class="sort-status" role="status"></p>
 	<nav class="category-nav" aria-label="Project categories">
 		<a href="#applications">Applications</a>

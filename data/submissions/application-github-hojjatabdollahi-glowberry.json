@@ -4,5 +4,6 @@
   "description": "An enhanced wallpaper service with live shaders and multi monitor support for COSMIC DE.",
   "repo": "https://github.com/hojjatabdollahi/glowberry",
   "icon": "https://raw.githubusercontent.com/hojjatabdollahi/glowberry/main/data/GlowBerry.svg",
-  "developer": "Hojjat"
+  "developer": "Hojjat",
+  "ai_usage": "none"
 }

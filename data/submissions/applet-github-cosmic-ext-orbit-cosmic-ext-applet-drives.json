@@ -5,5 +5,6 @@
   "repo": "https://github.com/cosmic-ext-orbit/cosmic-ext-applet-drives",
   "icon": "https://raw.githubusercontent.com/cosmic-ext-orbit/cosmic-ext-applet-drives/refs/heads/main/resources/icons/hicolor/scalable/apps/logo.svg",
   "developer": "Jonathan Capps",
-  "created_at": "2025-10-30"
+  "created_at": "2025-10-30",
+  "ai_usage": "none"
 }

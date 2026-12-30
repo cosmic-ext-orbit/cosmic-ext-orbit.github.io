@@ -4,5 +4,6 @@
   "description": "Port of hass-gshell-extension (GNOME Shell) to a COSMIC panel applet (Rust + libcosmic).",
   "repo": "https://github.com/rafalrojek/cosmic-applet-homeassistant",
   "icon": "https://raw.githubusercontent.com/rafalrojek/cosmic-applet-homeassistant/refs/heads/main/data/icons/hass-symbolic.svg",
-  "developer": "rafal"
+  "developer": "rafal",
+  "ai_usage": "assisted"
 }

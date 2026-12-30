@@ -109,4 +109,4 @@ Submit standalone desktop apps to **Flathub**. Submit Panel and Dock applets to 
 
 ## List your project in COSMIC Orbit
 
-Open the [COSMIC Orbit submission form](@/contribute.md), select the project type, and enter the name, description, repository URL, direct icon URL, and developer name. The form prepares a JSON file in GitHub. Use **Propose changes** or commit to a new branch, then create the pull request for the catalog maintainers to review.
+Open the [COSMIC Orbit submission form](@/contribute.md), select the project type, and enter the name, description, repository URL, direct icon URL, and developer name. The form prepares a JSON file in GitHub. Use **Propose changes** or commit to a new branch, then create the pull request for the catalog maintainers to review. The form also asks for the project’s AI usage level.

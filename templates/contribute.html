@@ -37,6 +37,22 @@
 		<label>Developer name
 			<input type="text" name="developer" maxlength="100" required>
 		</label>
+		<fieldset class="submission-form__fieldset">
+			<legend>AI usage</legend>
+			<p class="submission-form__hint">How was AI used to write this project? Your answer is shown on the catalog card.</p>
+			<label class="submission-form__option">
+				<input type="radio" name="ai_usage" value="none" required>
+				<span><strong>No AI</strong> — Written by people without generative AI tools.</span>
+			</label>
+			<label class="submission-form__option">
+				<input type="radio" name="ai_usage" value="assisted" required>
+				<span><strong>AI-assisted</strong> — AI helped with parts of the project. People wrote and reviewed the code.</span>
+			</label>
+			<label class="submission-form__option">
+				<input type="radio" name="ai_usage" value="generated" required>
+				<span><strong>AI-generated</strong> — AI generated most of the code, with limited human editing.</span>
+			</label>
+		</fieldset>
 		<button class="button button-primary" type="submit">Open pull request on GitHub</button>
 		<div id="submission-handoff" hidden>
 			<p>On GitHub, commit to a new branch or choose <strong>Propose changes</strong>, then select <strong>Create pull request</strong>.</p>

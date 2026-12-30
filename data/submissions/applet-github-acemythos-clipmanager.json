@@ -4,5 +4,6 @@
   "description": "Clipboard history applet for the COSMIC™ panel — search, pin, private mode, and a Super+V popup.",
   "repo": "https://github.com/AceMythos/ClipManager",
   "developer": "AceMythos",
-  "created_at": "2026-07-03"
+  "created_at": "2026-07-03",
+  "ai_usage": "none"
 }

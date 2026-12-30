@@ -5,5 +5,6 @@
   "repo": "https://github.com/Kartonrealista/cosmic-ext-2048",
   "icon": "https://raw.githubusercontent.com/Kartonrealista/cosmic-ext-2048/HEAD/res/icons/hicolor/scalable/apps/io.github.Kartonrealista.cosmic-ext-2048.svg",
   "developer": "Kartonrealista",
-  "created_at": "2024-07-01"
+  "created_at": "2024-07-01",
+  "ai_usage": "none"
 }

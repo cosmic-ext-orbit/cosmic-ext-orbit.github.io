@@ -4,5 +4,6 @@
   "description": "An RSS reader with a COSMIC panel applet.",
   "repo": "https://github.com/fagioli/FeedLizard-COSMIC",
   "icon": "https://raw.githubusercontent.com/fagioli/FeedLizard-COSMIC/main/data/io.github.feedlizard.FeedLizard.png",
-  "developer": "Brian Fagioli"
+  "developer": "Brian Fagioli",
+  "ai_usage": "none"
 }

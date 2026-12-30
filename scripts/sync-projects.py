@@ -25,6 +25,7 @@ PROJECT_TYPES = {
 }
 HOST_LABELS = {"github.com": "github", "codeberg.org": "codeberg", "gitlab.com": "gitlab"}
 FIELD_LIMITS = {"name": 100, "description": 400, "repo": 500, "icon": 500, "developer": 100}
+AI_USAGE_LEVELS = {"none", "assisted", "generated"}
 
 
 def project_filename(category, repository):
@@ -65,6 +66,8 @@ def read_project(path):
             if (url.scheme != "https" or not url.hostname or url.username is not None
                     or url.password is not None or any(char.isspace() for char in project[field])):
                 raise ValueError(f"{field} must be a public HTTPS URL")
+        if "ai_usage" in project and project["ai_usage"] not in AI_USAGE_LEVELS:
+            raise ValueError(f"ai_usage must be one of: {', '.join(sorted(AI_USAGE_LEVELS))}")
         if "created_at" in project:
             created_at = project["created_at"]
             if not isinstance(created_at, str) or date.fromisoformat(created_at).isoformat() != created_at:

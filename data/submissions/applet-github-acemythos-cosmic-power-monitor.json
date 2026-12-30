@@ -5,5 +5,6 @@
   "repo": "https://github.com/AceMythos/cosmic-power-monitor",
   "icon": "https://raw.githubusercontent.com/AceMythos/cosmic-power-monitor/HEAD/resources/io.github.AceMythos.cosmic-ext-applet-power-monitor.svg",
   "developer": "AceMythos",
-  "created_at": "2026-06-26"
+  "created_at": "2026-06-26",
+  "ai_usage": "assisted"
 }

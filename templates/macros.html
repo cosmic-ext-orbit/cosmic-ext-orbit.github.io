@@ -1,6 +1,6 @@
 <div class="project-grid">
 	{% for project in projects %}
-	<a class="project-card" href="{{ project.repo }}" target="_blank" rel="noopener noreferrer">
+	<a class="project-card" href="{{ project.repo }}" target="_blank" rel="noopener noreferrer" data-ai="{{ project.ai_usage | default(value="") }}">
 		{% if project.icon %}
 		<div class="project-card__icon">
 			<img src="{{ project.icon }}" alt="" loading="lazy" decoding="async">
@@ -8,13 +8,15 @@
 		{% endif %}
 		<div class="project-card__body">
 			<div class="project-card__heading">
-				<h4>{{ project.name }}</h4>
+				<div class="project-card__title">
+					<h4>{{ project.name }}</h4>
+				</div>
 				<span class="project-card__stars" data-github-stars hidden>
 					<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
 					<span data-github-stars-count></span>
 				</span>
 			</div>
-			{% if project.description %}<p>{{ project.description }}</p>{% endif %}
+			{% if project.description %}<p title="{{ project.description }}">{{ project.description }}</p>{% endif %}
 			{% if project.developer or project.created_at %}
 			<div class="project-card__meta">
 				{% if project.developer %}<span data-developer>{{ project.developer }}</span>{% endif %}
@@ -22,6 +24,19 @@
 			</div>
 			{% endif %}
 		</div>
+				{% if project.ai_usage == "none" %}
+				<span class="ai-badge ai-badge--none" role="img" aria-label="AI usage: No AI" title="No AI: No generative AI was used to write this project.">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M9 14.5c.8 1.1 1.8 1.7 3 1.7s2.2-.6 3-1.7"/></svg>
+				</span>
+				{% elif project.ai_usage == "assisted" %}
+				<span class="ai-badge ai-badge--assisted" role="img" aria-label="AI usage: AI-assisted" title="AI-assisted: AI helped with parts of the project. People wrote and reviewed the code.">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16v4M17 18h4"/></svg>
+				</span>
+				{% elif project.ai_usage %}
+				<span class="ai-badge ai-badge--generated" role="img" aria-label="AI usage: AI-generated" title="AI-generated: AI generated most of the code, with limited human editing.">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5"/></svg>
+				</span>
+				{% endif %}
 	</a>
 	{% endfor %}
 </div>

@@ -3,5 +3,6 @@
   "name": "Duo Status Applet",
   "description": "A combination status applet for the COSMIC desktop. Providing information about battery, volume, network, notifications, bluetooth, and more.",
   "repo": "https://codeberg.org/jwestall/duo-status-applet",
-  "developer": "Jacob Westall"
+  "developer": "Jacob Westall",
+  "ai_usage": "none"
 }

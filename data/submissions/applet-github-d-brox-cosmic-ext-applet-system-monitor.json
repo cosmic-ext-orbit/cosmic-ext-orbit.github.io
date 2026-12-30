@@ -5,5 +5,6 @@
   "repo": "https://github.com/D-Brox/cosmic-ext-applet-system-monitor",
   "icon": "https://raw.githubusercontent.com/D-Brox/cosmic-ext-applet-system-monitor/HEAD/res/dev.DBrox.CosmicSystemMonitor.svg",
   "developer": "D-Brox",
-  "created_at": "2024-08-31"
+  "created_at": "2024-08-31",
+  "ai_usage": "none"
 }

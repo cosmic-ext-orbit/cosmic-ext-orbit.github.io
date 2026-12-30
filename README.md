@@ -16,8 +16,8 @@ This regenerates the catalog before starting Zola. For a one-off build, run
 `python3 scripts/sync-projects.py && zola build`.
 
 Use a filename like `application-github-cosmic-orbit-web-apps.json`. The JSON contains its
-category, project name, description, repository URL, icon URL, and developer name. Existing
-projects may omit metadata they do not have. The sync script generates `data/catalog.json` from these files and fetches missing repository
+category, project name, description, repository URL, icon URL, and developer name. New submissions
+also set `ai_usage` to one of `none`, `assisted`, or `generated`. Existing projects may omit metadata they do not have. The sync script generates `data/catalog.json` from these files and fetches missing repository
 creation dates where available. The generated index is ignored by Git. CI creates it before deployment.
 
 ## Network Setup

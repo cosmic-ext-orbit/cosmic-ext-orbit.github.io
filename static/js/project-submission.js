@@ -11,6 +11,8 @@ function isPublicHttps(value) {
 	}
 }
 
+const AI_USAGE_LEVELS = new Set(["none", "assisted", "generated"]);
+
 const projectTypes = new Map([
 	["applications", "application"],
 	["applets", "applet"],
@@ -61,6 +63,9 @@ submissionForm.addEventListener("submit", (event) => {
 	const filename = repositoryFilename(project.category, project.repo);
 	if (isPublicHttps(project.repo) && !filename) {
 		submissionForm.elements.namedItem("repo").setCustomValidity("Enter the repository’s main URL, including its owner and name.");
+	}
+	if (!AI_USAGE_LEVELS.has(project.ai_usage)) {
+		submissionForm.elements.namedItem("ai_usage")[0].setCustomValidity("Choose how much AI was used.");
 	}
 	if (!submissionForm.reportValidity()) return;
 

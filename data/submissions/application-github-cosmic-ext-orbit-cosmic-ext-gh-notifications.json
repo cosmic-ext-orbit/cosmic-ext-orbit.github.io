@@ -4,5 +4,6 @@
   "description": "A GitHub notifications applet for the COSMIC desktop",
   "repo": "https://github.com/cosmic-ext-orbit/cosmic-ext-gh-notifications",
   "developer": "Eduardo Flores",
-  "created_at": "2025-10-04"
+  "created_at": "2025-10-04",
+  "ai_usage": "none"
 }
