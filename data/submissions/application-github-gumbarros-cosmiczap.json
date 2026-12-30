@@ -4,5 +4,6 @@
   "description": "A native WhatsApp client for the COSMIC desktop, written in Rust with libcosmic. Based on ZapFast.",
   "repo": "https://github.com/gumbarros/CosmicZap",
   "icon": "https://raw.githubusercontent.com/gumbarros/CosmicZap/HEAD/packaging/icons/cosmiczap.svg",
-  "developer": "gumbarros"
+  "developer": "gumbarros",
+  "ai_usage": "generated"
 }
