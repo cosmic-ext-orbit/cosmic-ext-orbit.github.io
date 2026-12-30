@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Prattle",
+  "description": "Talk instead of typing, in any app. The AI model runs on your own computer, so nothing you say ever leaves it (GPU or CPU work!).",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-prattle",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-prattle/HEAD/res/dev.kuiperbelt.Prattle.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-24",
+  "ai_usage": "generated"
+}

@@ -2,8 +2,9 @@
   "category": "applications",
   "name": "Faro",
   "description": "A flexible and beautiful window switcher that gives your Linux desktop what you've been missing from macOS or Windows.",
-  "repo": "https://github.com/prestonbrown/faro",
-  "icon": "https://raw.githubusercontent.com/prestonbrown/faro/HEAD/packaging/io.github.prestonbrown.Faro.svg",
+  "repo": "https://github.com/kuiperbelt-dev/faro",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/faro/HEAD/packaging/dev.kuiperbelt.Faro.svg",
   "developer": "Preston Brown",
-  "created_at": "2026-12-18"
+  "created_at": "2026-12-18",
+  "ai_usage": "generated"
 }

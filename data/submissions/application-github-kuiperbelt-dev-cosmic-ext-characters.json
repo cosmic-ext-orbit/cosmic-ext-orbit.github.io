@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Characters",
+  "description": "Quickly insert emoji, currency symbols and accented or special characters without googling for one to copy and paste.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-characters",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-characters/HEAD/res/dev.kuiperbelt.Characters.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-25",
+  "ai_usage": "generated"
+}
