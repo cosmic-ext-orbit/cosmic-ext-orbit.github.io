@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Calendar",
+  "description": "Your Google, Microsoft and Nextcloud calendars on your desktop. Type “lunch with Ana friday 12:30” and it's in, and answer your invitations there too. If you miss the calendar on your Mac or PC, this is it.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-calendar",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-calendar/HEAD/res/dev.kuiperbelt.Calendar.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-26",
+  "ai_usage": "generated"
+}

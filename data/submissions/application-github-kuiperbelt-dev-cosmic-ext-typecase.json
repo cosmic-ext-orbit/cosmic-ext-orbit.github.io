@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Typecase",
+  "description": "See every font on your computer in its own letters, compare a few with your own text, and get new ones from Google Fonts or from files.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-typecase",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-typecase/HEAD/res/dev.kuiperbelt.Typecase.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-28",
+  "ai_usage": "generated"
+}

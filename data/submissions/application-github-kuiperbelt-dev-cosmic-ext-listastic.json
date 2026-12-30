@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Listastic",
+  "description": "The to-do list you miss from your Mac or Windows PC. Type “call the dentist friday 9am”, get reminded when it's time, and keep the task lists you already have at Google, Microsoft or Nextcloud.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-listastic",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-listastic/HEAD/res/dev.kuiperbelt.Listastic.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-26",
+  "ai_usage": "generated"
+}
