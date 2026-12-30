@@ -1,0 +1,9 @@
+{
+  "category": "applets",
+  "name": "Oumuamua",
+  "description": "A frosted-glass app grid for the COSMIC™ desktop, centered on screen or attached to your panel like a Start menu. Search apps, open windows and files, and do quick math, all from one field.",
+  "repo": "https://github.com/Broly1/cosmic-ext-oumuamua",
+  "icon": "https://raw.githubusercontent.com/Broly1/cosmic-ext-oumuamua/main/resources/icons/oumuamua-cosmic.svg",
+  "developer": "Broly1",
+  "ai_usage": "assisted"
+}
