@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "Send to Kindle for COSMIC",
+  "description": "An unofficial app for sending personal documents to Kindle over Wi-Fi from the COSMIC desktop.",
+  "repo": "https://github.com/gumbarros/send-to-kindle-cosmic",
+  "icon": "https://raw.githubusercontent.com/gumbarros/send-to-kindle-cosmic/HEAD/assets/io.github.gumbarros.SendToKindle.svg",
+  "developer": "gumbarros",
+  "ai_usage": "generated"
+}
