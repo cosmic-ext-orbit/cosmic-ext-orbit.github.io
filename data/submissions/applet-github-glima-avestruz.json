@@ -3,6 +3,7 @@
   "name": "Avestruz",
   "description": "NOSTR client for the COSMIC Desktop",
   "repo": "https://github.com/glima/avestruz",
-  "icon": "https://github.com/glima/avestruz/blob/main/site/assets/icon.png",
-  "developer": "Gustavo Lima Chaves"
+  "icon": "https://raw.githubusercontent.com/glima/avestruz/refs/heads/main/site/assets/icon.png",
+  "developer": "Gustavo Lima Chaves",
+  "ai_usage": "assisted"
 }
