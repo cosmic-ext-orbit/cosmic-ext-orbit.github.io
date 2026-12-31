@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "AI Assistant",
+  "description": "Check Ollama status and launch cosmic-ai in a terminal. Configure local models and optional Claude or OpenAI access through COSMIC Extras.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-ai-applet",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-ai-applet/master/resources/io.github.reality2_roycdavies.cosmic-ai-applet.svg",
+  "developer": "Roy C. Davies"
+}

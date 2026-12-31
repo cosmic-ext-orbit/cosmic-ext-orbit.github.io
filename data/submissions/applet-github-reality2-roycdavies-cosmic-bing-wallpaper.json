@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Bing Wallpaper",
+  "description": "Set Bing’s daily image as your wallpaper, choose a region and schedule updates. Browse saved images to bring back a favourite.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-bing-wallpaper",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-bing-wallpaper/main/resources/io.github.reality2_roycdavies.cosmic-bing-wallpaper.svg",
+  "developer": "Roy C. Davies"
+}

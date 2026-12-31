@@ -1,0 +1,8 @@
+{
+  "category": "applets",
+  "name": "Clevetura TouchOnKeys",
+  "description": "Adjust touch sensitivity, gestures, backlighting and slider actions on a compatible Clevetura TouchOnKeys keyboard.",
+  "repo": "https://github.com/reality2-roycdavies/cosmic-clevetura",
+  "icon": "https://raw.githubusercontent.com/reality2-roycdavies/cosmic-clevetura/main/resources/io.github.reality2_roycdavies.cosmic-clevetura.svg",
+  "developer": "Roy C. Davies"
+}
