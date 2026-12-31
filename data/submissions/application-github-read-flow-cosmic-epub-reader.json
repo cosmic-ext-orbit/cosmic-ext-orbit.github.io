@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "Cosmic EPUB Reader",
+  "description": "EPUB reader library and standalone COSMIC reader (MIT)",
+  "repo": "https://github.com/read-flow/cosmic-epub-reader",
+  "icon": "https://github.com/read-flow/cosmic-epub-reader/blob/main/cosmic-epub-reader/resources/io.github.read_flow.CosmicEpubReader.svg",
+  "developer": "Peterpaul",
+  "ai_usage": "generated"
+}
