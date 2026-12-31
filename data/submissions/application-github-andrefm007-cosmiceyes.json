@@ -1,0 +1,8 @@
+{
+  "category": "applications",
+  "name": "CosmicEyes",
+  "description": "Native COSMIC blue-light filter overlay, software screen dimmer, and panel applet in pure Rust \n\n(Works as an app or can be put into the dock as a applet)",
+  "repo": "https://github.com/AndreFm007/cosmiceyes",
+  "icon": "https://raw.githubusercontent.com/AndreFm007/cosmiceyes/main/resources/io.github.AndreFm007.CosmicEyes.svg",
+  "developer": "André Marreiros"
+}
