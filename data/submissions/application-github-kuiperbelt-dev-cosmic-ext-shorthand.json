@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Shorthand",
-  "description": "Type a few letters in any program and get the whole text: your address, a signature, a reply you write ten times a week.",
+  "description": "A text expander for any program. Type a short abbreviation and get the whole text, with dates, names and choices filled in.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-shorthand",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-shorthand/HEAD/res/dev.kuiperbelt.Shorthand.svg",
   "developer": "Preston Brown",

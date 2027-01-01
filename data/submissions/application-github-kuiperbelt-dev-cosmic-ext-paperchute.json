@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Paperchute",
+  "description": "A document scanner for the COSMIC desktop. It scans from USB and network scanners, or opens pictures and PDF files, straightens and crops the pages, and saves them as a searchable PDF.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-paperchute",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-paperchute/HEAD/crates/scanner/res/dev.kuiperbelt.Paperchute.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-31",
+  "ai_usage": "generated"
+}

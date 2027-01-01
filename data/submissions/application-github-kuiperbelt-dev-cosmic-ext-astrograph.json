@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Astrograph",
-  "description": "A better screenshot tool that feels familiar. Grab the whole desktop, one window or just a piece of it, draw an arrow on it, black out the private stuff and show somebody exactly what you mean.",
+  "description": "A screenshot tool. Capture the desktop, a window or a region, draw on it, black out private parts, pin it above your windows, or copy the text out of it.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-astrograph",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-astrograph/HEAD/res/dev.kuiperbelt.Astrograph.svg",
   "developer": "Preston Brown",

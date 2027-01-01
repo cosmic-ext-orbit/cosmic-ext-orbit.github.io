@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Characters",
-  "description": "Quickly insert emoji, currency symbols and accented or special characters without googling for one to copy and paste.",
+  "description": "An emoji and symbol picker. Insert emoji, currency signs and accented letters in any app, or look up any named Unicode character.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-characters",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-characters/HEAD/res/dev.kuiperbelt.Characters.svg",
   "developer": "Preston Brown",

@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Pressman",
+  "description": "A print manager for COSMIC. Add and set up printers, check their ink, manage what is printing and what is waiting, and print envelopes with addresses from your contacts.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-pressman",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-pressman/HEAD/res/dev.kuiperbelt.Pressman.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-26",
+  "ai_usage": "generated"
+}

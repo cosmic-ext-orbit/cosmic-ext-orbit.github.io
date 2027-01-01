@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "CAD Studio",
-  "description": "Need a bracket, a box or a replacement knob? Describe it, let an AI agent model it, drag a slider until it fits and print it. No CAD skills needed.",
+  "description": "Makes 3D-printable parts from a description. Your AI agent (Claude Code, Codex or Gemini CLI) models the part, and you adjust it with sliders and send it to your slicer.",
   "repo": "https://github.com/kuiperbelt-dev/cad-studio-cosmic",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cad-studio-cosmic/HEAD/app/resources/app-icon.png",
   "developer": "Preston Brown",

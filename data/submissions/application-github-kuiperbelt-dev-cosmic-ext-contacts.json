@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Contacts",
-  "description": "The missing link to your Google contacts. Fix a phone number on your desktop and it's right on your phone too. Works with other accounts as well.",
+  "description": "An address book for your Google, Nextcloud and other CardDAV contacts. Changes sync to your phone, or keep contacts only on this computer.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-contacts",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-contacts/HEAD/res/dev.kuiperbelt.Contacts.svg",
   "developer": "Preston Brown",

@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Meridian",
-  "description": "Get your monitor to show the right colors, and get two monitors to match as well as they possibly can. Best with a USB colorimeter, but you can match two monitors by eye as well.",
+  "description": "Display calibration with a USB colorimeter. Sets brightness and white point, makes a color profile, and matches two monitors, by eye too.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-meridian",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-meridian/HEAD/packaging/dev.kuiperbelt.Meridian.svg",
   "developer": "Preston Brown",
