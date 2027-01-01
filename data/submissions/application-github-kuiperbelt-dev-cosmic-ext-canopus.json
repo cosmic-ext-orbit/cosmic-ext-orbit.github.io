@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Canopus",
-  "description": "Automatic backup of your files to a USB disk or a server. Look through any folder as it was and put back what you pick.",
+  "description": "Encrypted, automatic backups of your files to a USB disk or a server. BorgBackup, which Linux users have trusted for years, does the work, and an app that feels like Time Machine makes it easy.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-canopus",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-canopus/HEAD/res/dev.kuiperbelt.Canopus.svg",
   "developer": "Preston Brown",

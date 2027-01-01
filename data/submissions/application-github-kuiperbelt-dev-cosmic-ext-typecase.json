@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Typecase",
-  "description": "See every font on your computer in its own letters, compare a few with your own text, and get new ones from Google Fonts or from files.",
+  "description": "A font manager for COSMIC. Browse the fonts you have, compare up to four side by side with your own text, and install any of about 2,000 more from Google Fonts.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-typecase",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-typecase/HEAD/res/dev.kuiperbelt.Typecase.svg",
   "developer": "Preston Brown",

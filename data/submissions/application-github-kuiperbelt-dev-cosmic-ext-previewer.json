@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Previewer",
-  "description": "See what's in a photo, PDF, 3D model or office document without opening every single one of them. If you miss Quick Look on the Mac, this is for you.",
+  "description": "Quick file previews, like Quick Look on the Mac. Shows photos (RAW and HEIC too), PDFs, office documents, video, music, fonts, code, archives, 3D models and G-code.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-previewer",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-previewer/HEAD/res/dev.kuiperbelt.Previewer.svg",
   "developer": "Preston Brown",

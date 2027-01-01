@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Logbook",
+  "description": "A log inspection and action tool. It picks out the errors, crashes and failing services, and explains what happened and whether it matters. Then you can act on it: silence what is normal, get a notification when a problem comes back, find the missing package, or write up a bug report or a question for an AI.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-logbook",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-logbook/HEAD/res/dev.kuiperbelt.Logbook.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-31",
+  "ai_usage": "generated"
+}

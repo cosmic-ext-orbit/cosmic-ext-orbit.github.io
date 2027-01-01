@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Deepspace",
-  "description": "Out of disk space? Find out what's eating it and get it back, with the same kind of charts you already know from the Mac or Windows.",
+  "description": "A disk usage and cleanup tool. Charts show what fills your disks, and it finds caches, old downloads, duplicates and what grew since last time.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-deepspace",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-deepspace/HEAD/res/dev.kuiperbelt.Deepspace.svg",
   "developer": "Preston Brown",

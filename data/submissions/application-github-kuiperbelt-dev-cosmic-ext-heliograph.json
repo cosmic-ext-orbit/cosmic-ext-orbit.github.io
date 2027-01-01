@@ -1,0 +1,10 @@
+{
+  "category": "applications",
+  "name": "Heliograph",
+  "description": "Connects your Android phone to your COSMIC desktop. Photos, files and copied text go back and forth over your own Wi-Fi, without a cable or an account.",
+  "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-heliograph",
+  "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-heliograph/HEAD/res/dev.kuiperbelt.Heliograph.svg",
+  "developer": "Preston Brown",
+  "created_at": "2026-12-31",
+  "ai_usage": "generated"
+}

@@ -1,7 +1,7 @@
 {
   "category": "applications",
   "name": "Cairn",
-  "description": "A step up from your super basic calculator. Work out a budget or a recipe line by line, and change a number later without starting over. Graph a function if that's what you need.",
+  "description": "A calculator and notepad in one. Work line by line and change any number later, plot functions, and convert units and currencies. Has scientific and programmer modes.",
   "repo": "https://github.com/kuiperbelt-dev/cosmic-ext-cairn",
   "icon": "https://raw.githubusercontent.com/kuiperbelt-dev/cosmic-ext-cairn/HEAD/res/dev.kuiperbelt.Cairn.svg",
   "developer": "Preston Brown",
